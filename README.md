@@ -9,19 +9,17 @@ Sistema full-stack de controle de gastos residenciais, com cadastro de pessoas, 
 
 ## Estrutura do projeto
 
-controle-gastos/
-├── backend/          # API .NET
-│   ├── Controllers/  # Endpoints HTTP
-│   ├── Services/     # Regras de negócio
-│   ├── Models/       # Entidades do banco
-│   ├── DTOs/         # Objetos de entrada/saída da API
-│   ├── Data/          # DbContext (EF Core)
-│   └── Migrations/    # Migrations do Entity Framework Core
-└── frontend/         # Aplicação React
-└── src/
-├── components/  # Componentes React
-├── services/    # Chamadas à API
-└── types/       # Tipos TypeScript
+- `backend/` — API .NET
+  - `Controllers/` — Endpoints HTTP
+  - `Services/` — Regras de negócio
+  - `Models/` — Entidades do banco
+  - `DTOs/` — Objetos de entrada/saída da API
+  - `Data/` — DbContext (EF Core)
+  - `Migrations/` — Migrations do Entity Framework Core
+- `frontend/` — Aplicação React
+  - `src/components/` — Componentes React
+  - `src/services/` — Chamadas à API
+  - `src/types/` — Tipos TypeScript
 
 ## Como rodar o projeto
 
